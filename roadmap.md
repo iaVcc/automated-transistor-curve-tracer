@@ -38,14 +38,14 @@ Goal: Verify the external DAC and ADC modules before using them in the curve tra
 
 Goal: Build the first working curve tracing circuit using diodes as the device under test.
 
-* [ ] Build current-limited diode test circuit
-* [ ] Measure diode voltage and current
-* [ ] Generate first measured I-V curve
-* [ ] Characterize red, green and blue LEDs
-* [ ] Characterize 1N4007 rectifier diode
-* [ ] Characterize 1N5819 Schottky diode
-* [ ] Compare measured diode curves
-* [ ] Save plots and measurement data
+* [x] Build current-limited diode test circuit
+* [x] Measure diode voltage and current
+* [x] Generate first measured I-V curve
+* [x] Characterize red, green and blue LEDs
+* [x] Characterize 1N4007 rectifier diode
+* [x] Characterize 1N5819 Schottky diode
+* [x] Compare measured diode curves
+* [x] Save plots and measurement data
 
 
 
