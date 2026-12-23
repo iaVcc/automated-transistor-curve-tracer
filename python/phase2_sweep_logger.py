@@ -1,12 +1,6 @@
-"""Phase 2: run a DAC sweep on the ESP32, save it to CSV, and plot the accuracy.
+"""Phase 2: run a DAC sweep, save it to CSV, and plot measured vs set voltage.
 
-Usage (with the serial monitor closed, since only one program can own the port):
-    python python/phase2_sweep_logger.py --port COM3
-
-It sends "s" to the ESP32, collects every CSV row between "# SWEEP_START" and
-"# SWEEP_END", writes them to a timestamped file, then plots:
-    top:    measured voltage vs the voltage the DAC was told to output
-    bottom: the error between them, in millivolts
+    python python/phase2_sweep_logger.py
 """
 
 import argparse
@@ -17,17 +11,15 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
-import serial  # this is the pyserial package
+import serial
+from config import find_port
 
 
 def run_sweep(port: str, baud: int) -> list[tuple[int, float, float]]:
     rows = []
 
-    # "with" closes the port automatically, even if something crashes.
     with serial.Serial(port, baud, timeout=2) as ser:
-        # Opening the port resets most ESP32 boards. Wait for it to boot,
-        # then throw away the startup text.
-        time.sleep(2)
+        time.sleep(2)  # opening the port resets the ESP32
         ser.reset_input_buffer()
 
         ser.write(b"s\n")
@@ -38,7 +30,6 @@ def run_sweep(port: str, baud: int) -> list[tuple[int, float, float]]:
             if not raw:
                 raise TimeoutError("No data from the ESP32. Is the right firmware flashed?")
 
-            # errors="replace" stops one garbled byte from crashing the script.
             line = raw.decode(errors="replace").strip()
 
             if line == "# SWEEP_START":
@@ -47,7 +38,7 @@ def run_sweep(port: str, baud: int) -> list[tuple[int, float, float]]:
             if line == "# SWEEP_END":
                 break
             if not in_sweep or line.startswith("code"):
-                continue  # skip anything before the data and the header row
+                continue
 
             code, set_v, measured_v = line.split(",")
             rows.append((int(code), float(set_v), float(measured_v)))
@@ -69,8 +60,6 @@ def save_csv(rows, out_dir: Path) -> Path:
 
 
 def plot(rows, title: str):
-    # np.array turns the list of tuples into a 2D array; .T flips it so each
-    # column (code, set, measured) becomes its own 1D array we can unpack.
     codes, set_v, measured_v = np.array(rows).T
     error_mv = (measured_v - set_v) * 1000
 
@@ -98,12 +87,12 @@ def plot(rows, title: str):
 
 def main():
     parser = argparse.ArgumentParser(description="Phase 2 DAC/ADC sweep logger")
-    parser.add_argument("--port", default="COM3")
+    parser.add_argument("--port", help="e.g. COM4; leave out to auto-detect")
     parser.add_argument("--baud", type=int, default=115200)
     parser.add_argument("--out", type=Path, default=Path("data"))
     args = parser.parse_args()
 
-    rows = run_sweep(args.port, args.baud)
+    rows = run_sweep(args.port or find_port(), args.baud)
     path = save_csv(rows, args.out)
     print(f"Saved {path}")
     plot(rows, f"MCP4725 -> ADS1115 sweep ({path.name})")

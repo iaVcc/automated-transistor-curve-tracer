@@ -1,12 +1,12 @@
-# The purpose behind 'phase1_esp32_live_plot.py' is to receive those parsed
-# measurements and plot the voltage data live.
+# Phase 1: live plot of the ESP32 potentiometer voltage.
 
 import serial
 import time
 import matplotlib.pyplot as plt
 from collections import deque
+from config import find_port
 
-PORT = "COM3"
+PORT = find_port()
 BAUD_RATE = 9600
 MAX_POINTS = 50
 
@@ -29,7 +29,7 @@ def main():
         ax.set_ylabel("Voltage (V)")
         ax.set_ylim(0, 3.5)
 
-        # Stop cleanly when the plot window is closed.
+        # Exit when the plot window is closed.
         while plt.fignum_exists(fig.number):
             line = esp32.readline().decode("utf-8", errors="ignore").strip()
 

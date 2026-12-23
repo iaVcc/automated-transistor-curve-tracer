@@ -1,10 +1,10 @@
-# The point of 'phase1_esp32_live_plot.py' is to recieve and parse those
-# serial measurements on the computer.
+# Phase 1: print the ESP32's "raw,volts" serial stream.
 
 import serial
 import time
+from config import find_port
 
-PORT = "COM3"
+PORT = find_port()
 BAUD_RATE = 9600
 
 def main():
@@ -12,7 +12,7 @@ def main():
         time.sleep(2)
 
         while True:
-            # errors="ignore" skips garbage bytes the ESP32 can send when booting.
+            # Ignore junk bytes from the ESP32 boot log.
             line = esp32.readline().decode("utf-8", errors="ignore").strip()
 
             if not line:
