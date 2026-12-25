@@ -79,11 +79,21 @@ def turn_on_voltage(v, i, threshold_ma=0.1):
     return v[above[0]] if above.size else None
 
 
+# Match each curve to the part it came from. Unknown labels get matplotlib's default.
+COLORS = {
+    "1N4007": "black",
+    "1N5819": "darkorange",
+    "red_LED": "red",
+    "green_LED": "green",
+    "blue_LED": "blue",
+}
+
+
 def plot_curves(curves, title: str):
     fig, ax = plt.subplots(figsize=(8, 5))
 
     for label, (v, i) in curves.items():
-        ax.plot(v, i, "o-", markersize=2, label=label)
+        ax.plot(v, i, "o-", markersize=2, label=label, color=COLORS.get(label))
         von = turn_on_voltage(v, i)
         von_text = f"{von:.3f} V" if von is not None else "not reached"
         print(f"{label:>12}: turn-on (0.1 mA) = {von_text}, max current = {i.max():.3f} mA")
