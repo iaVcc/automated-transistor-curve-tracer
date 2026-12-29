@@ -1,0 +1,204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d84571c6-14df-4abd-8591-323f07ed1805")
+	(paper "A4")
+	(title_block
+		(title "Automated Transistor Curve Tracer")
+		(date "2026-12-28")
+		(rev "A")
+		(company "Ibrahim Ali")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20.32 166.37)
+		(size 88.9 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "18f3b011-b434-40de-b739-2ceb70e8d5c2")
+		(property "Sheetname" "Phase 4 - BJT curves"
+			(at 20.32 165.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase4.kicad_sch"
+			(at 20.32 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "curve_tracer"
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 123.19)
+		(size 88.9 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2531331e-a9df-4231-8445-40abbf170062")
+		(property "Sheetname" "Phase 3 - Diode I-V"
+			(at 20.32 122.4784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase3.kicad_sch"
+			(at 20.32 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "curve_tracer"
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 25.4)
+		(size 87.63 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "347a82d0-9f29-4118-9cfa-f4d0b5bcdcb4")
+		(property "Sheetname" "Phase 1 - Pot readout"
+			(at 21.59 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase1.kicad_sch"
+			(at 21.59 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "curve_tracer"
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 69.85)
+		(size 88.9 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9732e6a5-daf0-401f-80a2-6536d6250bf5")
+		(property "Sheetname" "Phase 2 - DAC and ADC check"
+			(at 20.32 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase2.kicad_sch"
+			(at 20.32 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "curve_tracer"
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

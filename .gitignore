@@ -11,3 +11,12 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# KiCad local/temp files
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+fp-info-cache
+_autosave-*
+.history/
