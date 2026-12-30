@@ -118,8 +118,9 @@ def plot_transfer(families, title: str):
         d = held(data)
         vds = data["vds_target"][0]
         ax_lin.plot(d["vgs"], d["id_ma"], "o-", color=f"C{n}", markersize=2, label=label)
-        pos = d["id_ma"] > 0.002
-        ax_log.semilogy(d["vgs"][pos], d["id_ma"][pos], "o-", color=f"C{n}", markersize=2, label=label)
+        # NaN instead of dropping points, so the line breaks at the noise floor instead of bridging it
+        id_log = np.where(d["id_ma"] > 0.002, d["id_ma"], np.nan)
+        ax_log.semilogy(d["vgs"], id_log, "o-", color=f"C{n}", markersize=2, label=label)
 
         vth = vgs_at_current(data, VTH_CURRENT_MA)
         if not np.isnan(vth):
