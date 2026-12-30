@@ -150,6 +150,52 @@
 		)
 	)
 	(sheet
+		(at 165.1 25.4)
+		(size 88.9 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "54665702-9255-4bc6-99cb-693455251f21")
+		(property "Sheetname" "Phase 5 - MOSFET curves"
+			(at 165.1 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase5.kicad_sch"
+			(at 165.1 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "curve_tracer"
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 20.32 69.85)
 		(size 88.9 25.4)
 		(exclude_from_sim no)

@@ -416,7 +416,7 @@
         "uuid": "d84571c6-14df-4abd-8591-323f07ed1805"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D1,#PWR1-41,Q1-3,#FLG1-2,R1-5,U1-16,RV1",
     "variants": []
   },
   "sheets": [
@@ -439,6 +439,10 @@
     [
       "18f3b011-b434-40de-b739-2ceb70e8d5c2",
       "Phase 4 - BJT curves"
+    ],
+    [
+      "54665702-9255-4bc6-99cb-693455251f21",
+      "Phase 5 - MOSFET curves"
     ]
   ],
   "text_variables": {},

@@ -2458,12 +2458,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "db90906b-4570-479c-ad07-ae3df25b3cbb")
+			(uuid "7b74cb42-e3bf-4d7b-a4d6-0ffe6ae0cc45")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR025")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -2536,12 +2540,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "ce5c43a0-0660-47fd-bd78-736f476983af")
+			(uuid "4308acc3-4e18-4db4-b827-1653763cdbab")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR026")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -2614,12 +2622,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ae3c230-2c42-466f-8374-18bcbaf37b7a")
+			(uuid "2801eba2-c244-469e-99ad-665dc4fd6aba")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR023")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -2691,27 +2703,31 @@
 			)
 		)
 		(pin "4"
-			(uuid "3286f070-10a1-49f5-b71a-1a0802fbafa6")
+			(uuid "144cdfc9-bebb-4119-ad3a-3160fab9518c")
 		)
 		(pin "6"
-			(uuid "260f178a-1c98-4864-a683-968757604495")
+			(uuid "7d911b4e-9cc1-4991-bb37-95bb2a4dcd6b")
 		)
 		(pin "2"
-			(uuid "798326b8-4eb7-4bfe-8990-1acebe1dc81c")
+			(uuid "8f9a389e-ae00-426b-b7e7-03a8b75f07dc")
 		)
 		(pin "5"
-			(uuid "366b3c6b-3ea5-4ecf-8177-72fc64a41cf9")
+			(uuid "520412d4-2a80-4aa5-9eb4-c4bb09b75062")
 		)
 		(pin "3"
-			(uuid "f5594357-5d4c-4890-a6b8-28c2f160aea9")
+			(uuid "56a0325e-2062-4ad5-9eaf-8a3e4c9775d9")
 		)
 		(pin "1"
-			(uuid "439932b9-e256-46c5-aef2-3e88267d79f4")
+			(uuid "3b7f8112-7478-40e3-b8db-a10e8165dbac")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "U12")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "U16")
 					(unit 1)
 				)
 			)
@@ -2810,18 +2826,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "4084f85d-d5b2-4382-97f3-d8b36d057574")
+			(uuid "9a315ade-4ead-4955-af7c-7a115201f222")
 		)
 		(pin "3"
-			(uuid "6fb94450-78b7-4d36-b930-79a819ecf308")
+			(uuid "72f48486-dfa1-4b95-896e-f224790d0c31")
 		)
 		(pin "1"
-			(uuid "c7983583-638d-48c4-a845-d1dc2b73ae98")
+			(uuid "b749c7dc-f7b6-4894-b94f-da6d7b31df7c")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "Q1")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -2894,12 +2914,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "494dbd0f-137c-4cb9-8fa5-4927fcb88504")
+			(uuid "19628491-5067-45c9-b0a2-337cd69f23ef")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR024")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -2972,12 +2996,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f09fd71-0d78-4e51-b5f4-c9778adeb503")
+			(uuid "8b4e9673-2b1c-4351-89b7-2657a0cc5fdb")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR028")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -3050,12 +3078,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "e8c058eb-f911-4c3d-8426-442fc118e9cb")
+			(uuid "44f7acfb-fb83-44ff-9724-2884ea713818")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR030")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -3127,39 +3159,43 @@
 			)
 		)
 		(pin "3"
-			(uuid "8d9a3fd0-f76e-4e00-9473-27feb72a35ab")
+			(uuid "12f852ab-6ba2-42c5-8f53-10172d3e026b")
 		)
 		(pin "7"
-			(uuid "224d9e80-108e-44c4-8481-9659114f477a")
+			(uuid "7653386c-7530-4506-aa49-ffa3c3ae34db")
 		)
 		(pin "1"
-			(uuid "fd4f42ef-92cc-4bc7-a107-a2c666ed0796")
+			(uuid "94fd7aa9-38a6-4b0f-bf33-706ab36aea95")
 		)
 		(pin "8"
-			(uuid "e1257f90-33e2-4594-926a-48fb4fc0a099")
+			(uuid "d963dab3-c9de-435b-826c-130d890db761")
 		)
 		(pin "4"
-			(uuid "7659b641-59c0-4b56-9f3b-eb9d3731b839")
+			(uuid "5abf02b9-0355-42ca-b3ed-75635a23e0bd")
 		)
 		(pin "9"
-			(uuid "9cdf68b0-045d-41f0-9f88-d0706762209a")
+			(uuid "c08ac560-acf7-4992-8085-46778f93b976")
 		)
 		(pin "2"
-			(uuid "12bac3ba-0630-4189-a83e-f20dadd3d226")
+			(uuid "b96b20fa-f2e8-4de2-92ec-15abc46c4a3f")
 		)
 		(pin "10"
-			(uuid "64cbb4d1-3abe-4548-b659-1b2210aedb5e")
+			(uuid "1210f916-a9df-45ca-9d05-b20f2d207c60")
 		)
 		(pin "5"
-			(uuid "8a76c4c2-f555-4318-98ab-6e4a996e9dc6")
+			(uuid "8220701c-12f7-4c2b-970d-d05e3d771f84")
 		)
 		(pin "6"
-			(uuid "5d137b4b-2ac4-4277-b445-0eef9328e2a4")
+			(uuid "47059532-aec9-48b9-ac12-9f161dbaffcf")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "U10")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -3231,99 +3267,103 @@
 			)
 		)
 		(pin "11"
-			(uuid "62be745a-ef73-4af7-885c-98a2ad06a175")
+			(uuid "f275bea3-95bd-4eaf-9766-5936ad222966")
 		)
 		(pin "8"
-			(uuid "f10b972f-25e7-4320-abe7-cf95b9f248ce")
+			(uuid "18f1e36a-c2ef-44e3-bd25-4ed5c80e3a91")
 		)
 		(pin "12"
-			(uuid "14510b43-473d-4518-bb9a-80a680a5cd8a")
+			(uuid "eb2505ac-ebfb-4670-ab86-7cea71580fac")
 		)
 		(pin "5"
-			(uuid "28ac39b6-90bf-43ec-941e-5cb668e2ff54")
+			(uuid "da03bfa4-7a67-400d-8ef5-4dc035534154")
 		)
 		(pin "13"
-			(uuid "0494099f-ac2d-4b5c-9700-073eef2476c1")
+			(uuid "a9b27ae8-693a-4f4a-8a29-d637ad21eaf0")
 		)
 		(pin "22"
-			(uuid "c9c26c9d-3f84-484a-ba87-1a9926a96436")
+			(uuid "27a301f1-3efe-4433-a4c1-b53feeb05365")
 		)
 		(pin "21"
-			(uuid "ad5ec344-1cc1-462f-9188-65ac6085b07c")
+			(uuid "4e2ec36f-10e3-4cc6-ba18-9b2814685926")
 		)
 		(pin "14"
-			(uuid "f63666f8-ba4b-4d74-8df2-1818566ea75c")
+			(uuid "0daafa65-eb77-46f0-933e-08b9cc3563c5")
 		)
 		(pin "30"
-			(uuid "612040ac-dd85-4c62-b462-c24fb820a5f8")
+			(uuid "5a8bf68a-2371-44dc-b84d-ec9ab4881f80")
 		)
 		(pin "6"
-			(uuid "9ae16615-0e02-4b9c-b1d4-f701d061c747")
+			(uuid "94640c13-4139-4431-af7c-3691790028d6")
 		)
 		(pin "2"
-			(uuid "f71671ba-d6c8-4491-80b9-5ee9c95c2bc0")
+			(uuid "6676609e-0003-491e-a155-4c7d68ee657e")
 		)
 		(pin "1"
-			(uuid "eb39883f-889a-4ab6-afd4-5fb56024759b")
+			(uuid "3dbc27f9-b0a6-4972-a426-ee83fb42411e")
 		)
 		(pin "16"
-			(uuid "980f6fff-4ef4-4380-8c97-ffea8ec4d63a")
+			(uuid "10b85983-e9f0-43d6-a84c-c492f8b1f793")
 		)
 		(pin "4"
-			(uuid "38f8e164-d0af-471d-9bf1-e00d58a22566")
+			(uuid "8ab1e1ba-f8c8-4fa2-865b-11bfa1495121")
 		)
 		(pin "10"
-			(uuid "e8c7a43d-41a8-473a-af93-f225452abfa9")
+			(uuid "84c1262f-79cf-42ad-a8a3-252bc6e98c8e")
 		)
 		(pin "15"
-			(uuid "30fc3205-b81d-440f-b39a-bfe0c1afa0a5")
+			(uuid "276c7b32-8558-45c1-abfa-591f553af199")
 		)
 		(pin "7"
-			(uuid "ae378dbc-92eb-403e-bfd9-ff16c4fa0f67")
+			(uuid "ea91810f-a1bc-4ff1-bc5a-5576411c5362")
 		)
 		(pin "17"
-			(uuid "6ae29f4e-1533-4ba3-8864-d096a636174f")
+			(uuid "f1a6d669-e8c5-4015-bf59-5bbfcdb014e1")
 		)
 		(pin "9"
-			(uuid "8df61ae2-0dc0-4fee-88d5-9ebd03825a67")
+			(uuid "d51bdd36-b24a-4bce-b48f-62a5048f2f42")
 		)
 		(pin "18"
-			(uuid "5cff3071-65e0-4518-ac90-4fb247c6d686")
+			(uuid "841ca5cc-0149-4596-9f23-286ed0037440")
 		)
 		(pin "19"
-			(uuid "e39cbceb-ee3e-4e57-8249-e508b9b822fa")
+			(uuid "729ac42e-04aa-4387-b657-ad751693a8e8")
 		)
 		(pin "20"
-			(uuid "76d708a9-86f6-410c-94cf-ec124c93850c")
+			(uuid "b6d518c9-6642-45e0-84f6-7b80438faa4c")
 		)
 		(pin "3"
-			(uuid "f5caad63-2ad2-413b-aebb-049736493741")
+			(uuid "bc675232-86c4-479a-8b49-815f36b64cbf")
 		)
 		(pin "23"
-			(uuid "fb498bd9-af8f-4753-b34e-131616c6a23b")
+			(uuid "4bbfbc97-ed8f-4d92-83af-acb34b23ced2")
 		)
 		(pin "24"
-			(uuid "7add6fc1-307b-4493-95e4-6dfd2d9adb88")
+			(uuid "af8a2ee7-7847-4ae6-914d-2ae5604d6b98")
 		)
 		(pin "25"
-			(uuid "215a0cdd-9c53-440f-be8e-794c8a6b47f2")
+			(uuid "b57882b4-79b5-43e3-98ef-05c9d8cf0c46")
 		)
 		(pin "27"
-			(uuid "b9a0729e-30cc-4579-bfa0-087b731fcb98")
+			(uuid "dd5bf934-07b5-4d68-b5d9-b29f0f38003b")
 		)
 		(pin "28"
-			(uuid "98717840-d170-49f9-938b-f00eff5198c1")
+			(uuid "9eb854b8-df5b-4bf8-b381-f6b78d946717")
 		)
 		(pin "29"
-			(uuid "032f9602-9789-4168-b938-52b7d6b1d237")
+			(uuid "52af03d0-5dff-49df-9b09-99664ab723f0")
 		)
 		(pin "26"
-			(uuid "efddcb06-734c-4785-86dd-9e58ae20b2ea")
+			(uuid "caf9bf84-cd6a-4f77-85c9-a36c01020e84")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "U9")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -3395,27 +3435,31 @@
 			)
 		)
 		(pin "4"
-			(uuid "85e468b9-0402-4aaf-ae7e-99e47456b162")
+			(uuid "7931497e-527d-4597-a8d3-57732799da4a")
 		)
 		(pin "6"
-			(uuid "381bc120-18be-4950-94bb-4af05290265c")
+			(uuid "3fdb7a34-0eff-417d-8d65-a240c819efc1")
 		)
 		(pin "2"
-			(uuid "0e617a22-0fb7-48c1-8237-0f2a1edfbed7")
+			(uuid "d4e971b7-7887-4c3c-a85a-4530ba108664")
 		)
 		(pin "5"
-			(uuid "dc149862-b40c-46a2-9fe8-11949cee943d")
+			(uuid "c8b6d976-c776-4766-a59e-3e2ac8eacaec")
 		)
 		(pin "3"
-			(uuid "ba69e294-8360-436f-b9b9-8c64fbfb18f8")
+			(uuid "f5c4ad5e-a423-492a-a0dd-3238d9984e78")
 		)
 		(pin "1"
-			(uuid "78285872-0144-498f-9e94-1013f09cdad7")
+			(uuid "8957a766-39c7-4b32-b3f1-3894ea1fc77d")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "U11")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -3488,12 +3532,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "662421e1-e941-4d45-b20b-5ab98414b202")
+			(uuid "2157fe21-8509-480a-8b89-272a1c6fa73b")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR027")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -3566,12 +3614,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f508e6a-b363-40f7-a1c3-df457ed5a385")
+			(uuid "e6b00480-5924-4edf-965f-1161d38e497d")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR029")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -3589,7 +3641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cef13838-53fd-4efc-be51-a9aedd78fcf5")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 179.07 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3645,15 +3697,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "de54b1b7-313e-4cf7-ad8a-93ae70199287")
+			(uuid "f330a814-b7b1-4698-8fc8-a5afe62b1402")
 		)
 		(pin "2"
-			(uuid "d4d492aa-8bb2-4a14-bc82-daa27dea8c6b")
+			(uuid "5f6aed9b-69f1-43d6-9ef6-b64a5000f93d")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
-					(reference "R2")
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3671,7 +3727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d44d581c-20a5-4634-ad17-703e0d37d3fc")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 161.29 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3725,15 +3781,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "90e97ce7-70fc-465f-be4d-f5ce45ffda00")
+			(uuid "675885a0-5f76-415b-864d-71fd33416fa1")
 		)
 		(pin "2"
-			(uuid "03b14584-bd11-4743-b95c-e64ae47818ca")
+			(uuid "716dece7-2922-4f54-8ea3-eea781eb23e7")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
-					(reference "R3")
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -3806,12 +3866,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "c80a5981-9410-4969-a2fd-d37a677ae23e")
+			(uuid "b531ba0b-892d-4487-8046-7a78e12007b4")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR022")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -3884,12 +3948,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd3efee3-6820-4676-9252-279031aeb2ee")
+			(uuid "234b8d62-b42c-4707-83d9-316cada37903")
 		)
 		(instances
 			(project "curve_tracer"
 				(path "/d84571c6-14df-4abd-8591-323f07ed1805/18f3b011-b434-40de-b739-2ceb70e8d5c2"
 					(reference "#PWR031")
+					(unit 1)
+				)
+				(path "/d84571c6-14df-4abd-8591-323f07ed1805/54665702-9255-4bc6-99cb-693455251f21"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)

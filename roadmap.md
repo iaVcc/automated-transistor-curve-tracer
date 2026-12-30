@@ -68,13 +68,13 @@ Goal: Extend the measurement setup to characterize small-signal BJTs.
 
 Goal: Add support for basic MOSFET transfer/output measurements.
 
-* [ ] Design safe MOSFET test circuit
-* [ ] Build initial 2N7000 test setup
-* [ ] Sweep gate voltage
-* [ ] Measure drain current
-* [ ] Generate MOSFET transfer curve
-* [ ] Test low-current power MOSFET behavior
-* [ ] Document threshold voltage behavior and limitations
+* [x] Design safe MOSFET test circuit
+* [x] Build initial 2N7000 test setup
+* [x] Sweep gate voltage
+* [x] Measure drain current
+* [x] Generate MOSFET transfer curve
+* [x] Test low-current power MOSFET behavior
+* [x] Document threshold voltage behavior and limitations
 
 
 
