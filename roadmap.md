@@ -53,14 +53,14 @@ Goal: Build the first working curve tracing circuit using diodes as the device u
 
 Goal: Extend the measurement setup to characterize small-signal BJTs.
 
-* [ ] Design safe BJT test circuit
-* [ ] Build initial 2N3904 test setup
-* [ ] Control base drive
-* [ ] Sweep collector voltage
-* [ ] Measure collector current
-* [ ] Generate first BJT output curve
-* [ ] Compare 2N3904 and 2N2222 behavior
-* [ ] Document measurement limitations and sources of error
+* [x] Design safe BJT test circuit
+* [x] Build initial 2N3904 test setup
+* [x] Control base drive
+* [x] Sweep collector voltage
+* [x] Measure collector current
+* [x] Generate first BJT output curve
+* [x] Compare 2N3904 and 2N2222 behavior
+* [x] Document measurement limitations and sources of error
 
 
 
